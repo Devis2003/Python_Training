@@ -1,0 +1,8 @@
+WARNING:root:This is a warning message
+ERROR:root:This is an error message
+CRITICAL:root:This is a critical message
+2026-05-22 10:55:09,442 - mytestlogger - INFO - my name is devi
+2026-05-22 10:55:09,442 - mytestlogger - DEBUG - debugging my code
+2026-05-22 10:59:12,797 - mytestlogger - INFO - value of a is 5 and value of b is 10
+2026-05-22 10:59:12,797 - mytestlogger - INFO - we are doing addition of 5 and 10
+2026-05-22 10:59:12,797 - mytestlogger - INFO - it will return 5 + 10
